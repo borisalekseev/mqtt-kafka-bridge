@@ -19,7 +19,7 @@ topics:
 
 ### Installation
 ```
-pip install mqtt-kafka-bridge
+not published yet
 ```
 
 ### Usage
