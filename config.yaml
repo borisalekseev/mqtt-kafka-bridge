@@ -1,0 +1,5 @@
+topics:
+  - source: /devices/+
+    destination: device-events
+  - source: /pools/+
+    destination: pool-events

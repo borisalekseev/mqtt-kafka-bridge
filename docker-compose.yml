@@ -1,0 +1,10 @@
+services:
+  kafka:
+    image: apache/kafka:latest
+    ports:
+      - 9092:9092
+
+  mosquitto:
+    image: eclipse-mosquitto:latest
+    ports:
+      - 1883:1883
